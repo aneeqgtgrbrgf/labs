@@ -1,0 +1,41 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.light {
+    min-height: 100vh;
+    padding: 30px;
+    background: #f1f4f8;
+    color: #263445;
+    text-align: center;
+}
+
+.dark {
+    min-height: 100vh;
+    padding: 30px;
+    background: #202b38;
+    color: white;
+    text-align: center;
+}
+
+.card {
+    max-width: 400px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 10px;
+    background: white;
+    color: #263445;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background: #168aad;
+    color: white;
+    cursor: pointer;
+}
